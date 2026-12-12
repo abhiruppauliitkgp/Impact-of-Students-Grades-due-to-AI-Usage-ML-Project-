@@ -2,7 +2,7 @@
 
 This is my first machine learning project. I wanted to see how well simple models can predict a student's final exam score from their study habits, sleep, attendance, previous GPA, and how many hours they use AI tools.
 
-The whole project is in one notebook: [`StudentTestScore.ipynb`](StudentTestScore.ipynb).
+The whole project is in one notebook: [`ImpactOnGrades.ipynb`](ImpactOnGrades.ipynb).
 
 ## Dataset
 
@@ -61,13 +61,13 @@ The tree gets better as it is allowed more leaves, then flattens out after about
 
 ## How to run it
 
-1. Put `StudentTestScore.ipynb` and `StudentsAIUsage.csv` in the same folder.
+1. Put `ImpactOnGrades.ipynb` and `StudentsAIUsage.csv` in the same folder.
 2. Install the libraries: `pip install -r requirements.txt`
 3. Start Jupyter with `jupyter notebook`, open the notebook, and run all cells. The notebook also runs in Google Colab if you upload the CSV.
 
 ## Files
 
-- `StudentTestScore.ipynb`: the full analysis, with explanations
+- `ImpactOnGrades.ipynb`: the full analysis, with explanations
 - `StudentsAIUsage.csv`: the dataset
 - `requirements.txt`: the libraries needed
 - `tree_error_vs_k.png`, `predicted_vs_actual.png`: the charts used above
